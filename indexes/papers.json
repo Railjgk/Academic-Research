@@ -1,0 +1,112 @@
+[
+  {
+    "paper_id": "2026-jeong-your-vision-language-action-model-already-has-attention-heads-for-path-deviation-detection",
+    "title": "Your Vision-Language-Action Model Already Has Attention Heads For Path Deviation Detection",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "primary_domain": "robotics",
+    "secondary_tags": [
+      "vision-language-action",
+      "embodied ai",
+      "robot navigation",
+      "anomaly detection",
+      "safe recovery"
+    ],
+    "authors": [
+      "Jaehwan Jeong",
+      "Evelyn Zhu",
+      "Jinying Lin",
+      "Emmanuel Jaimes",
+      "Tuan-Anh Vu",
+      "Jungseock Joo",
+      "Sangpil Kim",
+      "M. Khalid Jawed"
+    ],
+    "path": "papers/2026-jeong-your-vision-language-action-model-already-has-attention-heads-for-path-deviation-detection"
+  },
+  {
+    "paper_id": "2026-team-attention-residuals",
+    "title": "Attention Residuals",
+    "year": "2026",
+    "venue": "unknown",
+    "primary_domain": "llm",
+    "secondary_tags": [
+      "transformer architecture",
+      "residual connections",
+      "training stability",
+      "depth-wise routing",
+      "llm pretraining"
+    ],
+    "authors": [
+      "Kimi Team",
+      "Chen, Guangyu",
+      "Zhang, Yu",
+      "Su, Jianlin",
+      "Xu, Weixin",
+      "Pan, Siyuan",
+      "Wang, Yaoyu",
+      "Wang, Yucheng",
+      "Chen, Guanduo",
+      "Yin, Bohong",
+      "Chen, Yutian",
+      "Yan, Junjie",
+      "Wei, Ming",
+      "Zhang, Y.",
+      "Meng, Fanqing",
+      "Hong, Chao",
+      "Xie, Xiaotong",
+      "Liu, Shaowei",
+      "Lu, Enzhe",
+      "Tai, Yunpeng",
+      "Chen, Yanru",
+      "Men, Xin",
+      "Guo, Haiqing",
+      "Charles, Y.",
+      "Lu, Haoyu",
+      "Sui, Lin",
+      "Zhu, Jinguo",
+      "Zhou, Zaida",
+      "He, Weiran",
+      "Huang, Weixiao",
+      "Xu, Xinran",
+      "Wang, Yuzhi",
+      "Lai, Guokun",
+      "Du, Yulun",
+      "Wu, Yuxin",
+      "Yang, Zhilin",
+      "Zhou, Xinyu"
+    ],
+    "path": "papers/2026-team-attention-residuals"
+  },
+  {
+    "paper_id": "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention",
+    "title": "HISA: Efficient Hierarchical Indexing for Fine-Grained Sparse Attention",
+    "year": "2026",
+    "venue": "arXiv preprint",
+    "primary_domain": "llm",
+    "secondary_tags": [
+      "long-context inference",
+      "sparse attention",
+      "attention indexing",
+      "inference systems",
+      "training-free acceleration"
+    ],
+    "authors": [
+      "Yufei Xu",
+      "Fanxu Meng",
+      "Fan Jiang",
+      "Yuxuan Wang",
+      "Ruijie Zhou",
+      "Zhaohui Wang",
+      "Jiexi Wu",
+      "Zhixin Pan",
+      "Xiaojuan Tang",
+      "Wenjie Pei",
+      "Tongxuan Liu",
+      "Di Yin",
+      "Xing Sun",
+      "Muhan Zhang"
+    ],
+    "path": "papers/2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention"
+  }
+]

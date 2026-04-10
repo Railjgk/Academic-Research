@@ -1,0 +1,9 @@
+{
+  "llm_calls": 3,
+  "total_tokens": 61594,
+  "repo_candidates": 3,
+  "final_relations": 6,
+  "arxiv_queries": 6,
+  "scholar_queries": 0,
+  "query_rewrites": 0
+}

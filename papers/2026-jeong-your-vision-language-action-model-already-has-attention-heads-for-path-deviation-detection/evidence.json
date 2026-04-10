@@ -1,0 +1,65 @@
+[
+  {
+    "claim_type": "problem",
+    "snippet": "The paper argues that VLA navigation models are vulnerable to hallucinations that cause trajectory deviations and that existing detection approaches rely on heuristics, auxiliary training, or heavy external models.",
+    "source_type": "pdf",
+    "location": "pages 1-2",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "discovery",
+    "snippet": "The authors identify a small subset of internal attention heads, called Navigation Heads, that align spatiotemporal visual observations with navigation instructions and degrade in characteristic ways during path deviation.",
+    "source_type": "pdf",
+    "location": "pages 2-3",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "method",
+    "snippet": "The framework performs training-free anomaly detection by monitoring the entropy and dynamics of selected navigation heads online, then triggers rollback to the last safe checkpoint.",
+    "source_type": "pdf",
+    "location": "pages 5-6",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "rollback_policy",
+    "snippet": "The paper integrates the detection signal with a lightweight RL controller that uses LiDAR costmaps and relative goal states to execute obstacle-aware rollback maneuvers.",
+    "source_type": "pdf",
+    "location": "pages 5 and 9-10",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "main_result",
+    "snippet": "The abstract reports that just three attention heads achieve a 44.6% deviation detection rate with an 11.7% false-positive rate.",
+    "source_type": "pdf",
+    "location": "page 1",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "detection_table",
+    "snippet": "Table 2 reports that the proposed method outperforms rule-based baselines on R2R validation splits, reaching step-level F1 scores of 78.3% on Val-Seen and 76.4% on Val-Unseen.",
+    "source_type": "pdf",
+    "location": "page 12",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "rl_result",
+    "snippet": "The RL obstacle-avoidance policy reaches 87.3% success rate, 10.6% collision rate, and 2.0% termination rate, substantially outperforming classical local planners in the reported setup.",
+    "source_type": "pdf",
+    "location": "page 13",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "real_world",
+    "snippet": "The system is deployed on a real mobile robot with an NVIDIA Jetson AGX Orin, and the paper presents real-world examples of obstacle avoidance and rollback recovery.",
+    "source_type": "pdf",
+    "location": "pages 14 and 31-33, 37-38",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "limitation",
+    "snippet": "The conclusion notes that merely correcting the physical trajectory without synchronizing the VLA model's internal context may still allow repetitive cognitive errors and suggests active replanning or re-prompting as future work.",
+    "source_type": "pdf",
+    "location": "page 14",
+    "confidence": "high"
+  }
+]

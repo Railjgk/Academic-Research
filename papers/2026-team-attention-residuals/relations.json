@@ -1,0 +1,87 @@
+{
+  "paper_id": "2026-team-attention-residuals",
+  "repo_first_policy": true,
+  "relations": [
+    {
+      "external_key": "arxiv:2402.02622",
+      "title": "DenseFormer: Enhancing Information Flow in Transformers via Depth Weighted Averaging",
+      "source": "arxiv",
+      "source_url": "https://arxiv.org/abs/2402.02622",
+      "relation_type": "same-problem-space",
+      "why_related": "Both papers try to improve information flow across depth by letting later layers directly reuse earlier representations. DenseFormer uses static learned depth-weighted averages, while Attention Residuals upgrades that idea to input-dependent softmax selection over previous layer outputs.",
+      "venue": "ICML 2024",
+      "year": "2024",
+      "authors": [
+        "Matteo Pagliardini",
+        "Amirkeivan Mohtashami",
+        "Francois Fleuret",
+        "Martin Jaggi"
+      ],
+      "affiliations": [],
+      "confidence": "high"
+    },
+    {
+      "external_key": "arxiv:2409.19606",
+      "title": "Hyper-Connections",
+      "source": "arxiv",
+      "source_url": "https://arxiv.org/abs/2409.19606",
+      "relation_type": "same-problem-space",
+      "why_related": "Hyper-Connections is a broader attempt to replace or generalize residual connections in deep networks. Attention Residuals focuses more narrowly on depth-wise aggregation for LLMs and uses attention-style routing rather than expanded multi-stream hyper hidden states.",
+      "venue": "arXiv preprint",
+      "year": "2025",
+      "authors": [
+        "Defa Zhu",
+        "Hongzhi Huang",
+        "Zihao Huang",
+        "Yutao Zeng",
+        "Yunyao Mao",
+        "Banggu Wu",
+        "Qiyang Min",
+        "Xun Zhou"
+      ],
+      "affiliations": [
+        "Seed-Foundation-Model Team, ByteDance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "external_key": "arxiv:2512.24880",
+      "title": "mHC: Manifold-Constrained Hyper-Connections",
+      "source": "arxiv",
+      "source_url": "https://arxiv.org/abs/2512.24880",
+      "relation_type": "same-method-family",
+      "why_related": "The paper directly compares against mHC as a modern dynamic residual generalization. Both works target the instability and limited expressivity of standard residual paths, but AttnRes uses explicit softmax attention over previous layer outputs instead of multi-stream manifold-constrained mixing.",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "authors": [
+        "Zhenda Xie",
+        "Yixuan Wei",
+        "Huanqi Cao",
+        "Chenggang Zhao",
+        "Chengqi Deng",
+        "Jiashi Li",
+        "Damai Dai",
+        "Huazuo Gao",
+        "Jiang Chang",
+        "Kuai Yu",
+        "Liang Zhao",
+        "Shangyan Zhou",
+        "Zhean Xu",
+        "Zhengyan Zhang",
+        "Wangding Zeng",
+        "Shengding Hu",
+        "Yuqing Wang",
+        "Jingyang Yuan",
+        "Lean Wang",
+        "Wenfeng Liang"
+      ],
+      "affiliations": [],
+      "confidence": "high"
+    }
+  ],
+  "notes": [
+    "Repository-first matching checked the existing HISA and VLA papers, but neither was close enough in task or method family to count as a strong internal relation.",
+    "Because the repository did not contain an in-domain residual-architecture paper, this entry fell back to external related work from arXiv.",
+    "Affiliations are included only when they were explicit on the source page; otherwise they are left empty rather than guessed."
+  ]
+}

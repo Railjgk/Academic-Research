@@ -1,0 +1,23 @@
+{
+  "task": "paper-processing",
+  "paper_id": "2026-jeong-your-vision-language-action-model-already-has-attention-heads-for-path-deviation-detection",
+  "timestamp_local": "2026-04-10T16:53:20.285872",
+  "tokenizer": "o200k_base",
+  "estimated_input_tokens": 25755,
+  "estimated_output_tokens": 4445,
+  "estimated_total_tokens": 30200,
+  "repo_candidates_found": 1,
+  "repo_relations_selected": 0,
+  "external_candidates_considered": 0,
+  "output_breakdown": {
+    "metadata.json": 493,
+    "evidence.json": 722,
+    "summary.md": 283,
+    "review.md": 694,
+    "rebuttal.md": 364,
+    "classification.json": 231,
+    "paper-share.md": 1562,
+    "relations.json": 96
+  },
+  "note": "Tokenizer-based estimate for local paper processing and repo-first relation check."
+}

@@ -1,0 +1,51 @@
+{
+  "paper_id": "2026-jeong-your-vision-language-action-model-already-has-attention-heads-for-path-deviation-detection",
+  "title": "Your Vision-Language-Action Model Already Has Attention Heads For Path Deviation Detection",
+  "authors": [
+    "Jaehwan Jeong",
+    "Evelyn Zhu",
+    "Jinying Lin",
+    "Emmanuel Jaimes",
+    "Tuan-Anh Vu",
+    "Jungseock Joo",
+    "Sangpil Kim",
+    "M. Khalid Jawed"
+  ],
+  "affiliations": [
+    "Korea University",
+    "University of California, Los Angeles",
+    "NVIDIA"
+  ],
+  "year": "2026",
+  "venue": "arXiv preprint",
+  "submission_status": "arXiv preprint",
+  "arxiv_id": "2603.13782",
+  "primary_subject": "cs.RO",
+  "source_type": "pdf",
+  "source_url": "https://arxiv.org/abs/2603.13782",
+  "source_pdf": "papers/2026-jeong-your-vision-language-action-model-already-has-attention-heads-for-path-deviation-detection/source.pdf",
+  "code_url": "unknown",
+  "abstract": "The paper studies hallucination-induced path deviations in Vision-Language-Action navigation models and discovers that a small subset of internal attention heads can act as built-in path-deviation detectors. It proposes a training-free anomaly-detection framework based on these Navigation Heads and couples the detection signal with a lightweight RL rollback policy for safe recovery on both simulation and real robots.",
+  "keywords": [
+    "vision-language-action",
+    "robot navigation",
+    "attention heads",
+    "anomaly detection",
+    "safe recovery"
+  ],
+  "methods": [
+    "navigation head discovery",
+    "training-free anomaly detection",
+    "attention entropy monitoring",
+    "RL rollback controller"
+  ],
+  "datasets": [
+    "VLN-CE R2R",
+    "Isaac Lab simulation",
+    "real-world mobile robot deployment"
+  ],
+  "notes": [
+    "The paper uses NaVILA as the VLA backbone and integrates a lightweight RL policy for rollback.",
+    "The abstract states that source code will be publicly available."
+  ]
+}

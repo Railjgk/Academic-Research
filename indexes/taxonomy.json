@@ -1,0 +1,34 @@
+{
+  "robotics": {
+    "paper_count": 1,
+    "papers": [
+      "2026-jeong-your-vision-language-action-model-already-has-attention-heads-for-path-deviation-detection"
+    ],
+    "secondary_tag_counts": {
+      "vision-language-action": 1,
+      "embodied ai": 1,
+      "robot navigation": 1,
+      "anomaly detection": 1,
+      "safe recovery": 1
+    }
+  },
+  "llm": {
+    "paper_count": 2,
+    "papers": [
+      "2026-team-attention-residuals",
+      "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention"
+    ],
+    "secondary_tag_counts": {
+      "transformer architecture": 1,
+      "residual connections": 1,
+      "training stability": 1,
+      "depth-wise routing": 1,
+      "llm pretraining": 1,
+      "long-context inference": 1,
+      "sparse attention": 1,
+      "attention indexing": 1,
+      "inference systems": 1,
+      "training-free acceleration": 1
+    }
+  }
+}

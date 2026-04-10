@@ -1,0 +1,27 @@
+{
+  "paper_id": "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention",
+  "primary_domain": "llm",
+  "secondary_tags": [
+    "long-context inference",
+    "sparse attention",
+    "attention indexing",
+    "inference systems",
+    "training-free acceleration"
+  ],
+  "task_tags": [
+    "long-context serving",
+    "token selection",
+    "attention acceleration"
+  ],
+  "method_family": [
+    "hierarchical sparse attention",
+    "coarse-to-fine search",
+    "block-to-token reranking"
+  ],
+  "benchmarks": [
+    "Needle-in-a-Haystack",
+    "LongBench"
+  ],
+  "reasoning": "The paper is fundamentally about inference-time acceleration for long-context LLM attention. Its core novelty lies in a hierarchical indexer for token-level sparse attention, so the best fit is LLM plus sparse-attention systems rather than a generic optimization or retrieval category.",
+  "confidence": "high"
+}

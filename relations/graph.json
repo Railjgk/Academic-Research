@@ -1,0 +1,85 @@
+{
+  "paper_count": 3,
+  "papers": [
+    "2026-jeong-your-vision-language-action-model-already-has-attention-heads-for-path-deviation-detection",
+    "2026-team-attention-residuals",
+    "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention"
+  ],
+  "external_papers": [
+    {
+      "external_key": "arxiv:2402.02622",
+      "title": "DenseFormer: Enhancing Information Flow in Transformers via Depth Weighted Averaging",
+      "venue": "ICML 2024",
+      "year": "2024"
+    },
+    {
+      "external_key": "arxiv:2409.19606",
+      "title": "Hyper-Connections",
+      "venue": "arXiv preprint",
+      "year": "2025"
+    },
+    {
+      "external_key": "arxiv:2512.24880",
+      "title": "mHC: Manifold-Constrained Hyper-Connections",
+      "venue": "arXiv preprint",
+      "year": "2026"
+    },
+    {
+      "external_key": "arxiv:2603.12201",
+      "title": "IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse",
+      "venue": "arXiv preprint",
+      "year": "2026"
+    },
+    {
+      "external_key": "acl:2025.acl-long.1126",
+      "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+      "venue": "ACL 2025",
+      "year": "2025"
+    },
+    {
+      "external_key": "arxiv:2502.13189",
+      "title": "MoBA: Mixture of Block Attention for Long-Context LLMs",
+      "venue": "arXiv preprint",
+      "year": "2025"
+    }
+  ],
+  "edge_count": 6,
+  "edges": [
+    {
+      "paper_id": "2026-team-attention-residuals",
+      "external_key": "arxiv:2402.02622",
+      "relation_type": "same-problem-space",
+      "confidence": "high"
+    },
+    {
+      "paper_id": "2026-team-attention-residuals",
+      "external_key": "arxiv:2409.19606",
+      "relation_type": "same-problem-space",
+      "confidence": "high"
+    },
+    {
+      "paper_id": "2026-team-attention-residuals",
+      "external_key": "arxiv:2512.24880",
+      "relation_type": "same-method-family",
+      "confidence": "high"
+    },
+    {
+      "paper_id": "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention",
+      "external_key": "arxiv:2603.12201",
+      "relation_type": "same-method-family",
+      "confidence": "high"
+    },
+    {
+      "paper_id": "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention",
+      "external_key": "acl:2025.acl-long.1126",
+      "relation_type": "contrasts-with",
+      "confidence": "medium"
+    },
+    {
+      "paper_id": "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention",
+      "external_key": "arxiv:2502.13189",
+      "relation_type": "contrasts-with",
+      "confidence": "high"
+    }
+  ]
+}

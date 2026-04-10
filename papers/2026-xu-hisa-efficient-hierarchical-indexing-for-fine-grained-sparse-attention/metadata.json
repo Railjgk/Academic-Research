@@ -1,0 +1,52 @@
+{
+  "paper_id": "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention",
+  "title": "HISA: Efficient Hierarchical Indexing for Fine-Grained Sparse Attention",
+  "authors": [
+    "Yufei Xu",
+    "Fanxu Meng",
+    "Fan Jiang",
+    "Yuxuan Wang",
+    "Ruijie Zhou",
+    "Zhaohui Wang",
+    "Jiexi Wu",
+    "Zhixin Pan",
+    "Xiaojuan Tang",
+    "Wenjie Pei",
+    "Tongxuan Liu",
+    "Di Yin",
+    "Xing Sun",
+    "Muhan Zhang"
+  ],
+  "affiliations": [],
+  "year": "2026",
+  "venue": "arXiv preprint",
+  "submission_status": "Preprint. Under review.",
+  "arxiv_id": "2603.28458",
+  "primary_subject": "cs.LG",
+  "source_type": "pdf",
+  "source_url": "https://arxiv.org/abs/2603.28458",
+  "source_pdf": "papers/2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention/source.pdf",
+  "code_url": "https://github.com/MuLabPKU/TransArch",
+  "abstract": "HISA replaces the flat token-wise indexer used in token-level sparse attention with a two-stage hierarchical search: block-level coarse filtering followed by token-level refinement inside retained blocks. The method is training-free, preserves the downstream sparse attention interface, and reports up to 3.75x kernel-level speedup at 64K context while maintaining performance close to the original DSA on Needle-in-a-Haystack and LongBench.",
+  "keywords": [
+    "sparse attention",
+    "long-context llm",
+    "hierarchical indexing",
+    "inference acceleration",
+    "attention systems"
+  ],
+  "methods": [
+    "hierarchical indexed sparse attention",
+    "block-level coarse filtering",
+    "token-level refinement",
+    "training-free inference-time replacement"
+  ],
+  "datasets": [
+    "Needle-in-a-Haystack",
+    "LongBench"
+  ],
+  "notes": [
+    "Affiliations are not explicitly extracted from the PDF text dump and are left unknown.",
+    "The paper evaluates indexer replacement in DeepSeek-V3.2 and GLM-5."
+  ]
+}

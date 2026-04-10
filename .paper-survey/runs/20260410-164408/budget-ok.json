@@ -1,0 +1,27 @@
+{
+  "allowed": false,
+  "limits": {
+    "llm_calls": 6,
+    "total_tokens": 100000,
+    "repo_candidates": 10,
+    "final_relations": 5,
+    "arxiv_queries": 2,
+    "scholar_queries": 1,
+    "query_rewrites": 2
+  },
+  "usage": {
+    "llm_calls": 1,
+    "total_tokens": 6043,
+    "repo_candidates": 0,
+    "final_relations": 3,
+    "arxiv_queries": 3,
+    "scholar_queries": 0,
+    "query_rewrites": 0
+  },
+  "exceeded": {
+    "arxiv_queries": {
+      "used": 3,
+      "limit": 2
+    }
+  }
+}

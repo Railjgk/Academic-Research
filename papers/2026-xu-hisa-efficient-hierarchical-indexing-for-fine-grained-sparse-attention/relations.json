@@ -1,0 +1,111 @@
+{
+  "paper_id": "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention",
+  "repo_first_policy": true,
+  "relations": [
+    {
+      "external_key": "arxiv:2603.12201",
+      "title": "IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse",
+      "source": "arxiv",
+      "source_url": "https://arxiv.org/abs/2603.12201",
+      "relation_type": "same-method-family",
+      "why_related": "Both papers target the DSA-style indexer bottleneck without changing the downstream sparse attention operator. HISA reduces within-layer search cost by hierarchical coarse-to-fine selection, while IndexCache reduces cross-layer redundancy by reusing top-k selections between layers.",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "authors": [
+        "Yushi Bai",
+        "Qian Dong",
+        "Ting Jiang",
+        "Xin Lv",
+        "Zhengxiao Du",
+        "Aohan Zeng",
+        "Jie Tang",
+        "Juanzi Li"
+      ],
+      "affiliations": [
+        "Tsinghua University",
+        "Z.ai"
+      ],
+      "confidence": "high"
+    },
+    {
+      "external_key": "acl:2025.acl-long.1126",
+      "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+      "source": "acl",
+      "source_url": "https://aclanthology.org/2025.acl-long.1126/",
+      "relation_type": "contrasts-with",
+      "why_related": "Both works aim to make long-context sparse attention practical, but NSA is a trainable architecture-level sparse attention design while HISA is a training-free, plug-in replacement for the token-wise indexer used by existing sparse-attention systems.",
+      "venue": "ACL 2025",
+      "year": "2025",
+      "authors": [
+        "Jingyang Yuan",
+        "Huazuo Gao",
+        "Damai Dai",
+        "Junyu Luo",
+        "Liang Zhao",
+        "Zhengyan Zhang",
+        "Zhenda Xie",
+        "Y. X. Wei",
+        "Lean Wang",
+        "Zhiping Xiao",
+        "Yuqing Wang",
+        "Chong Ruan",
+        "Ming Zhang",
+        "Wenfeng Liang",
+        "Wangding Zeng"
+      ],
+      "affiliations": [
+        "DeepSeek-AI",
+        "Key Laboratory for Multimedia Information Processing, School of Computer Science, Peking University, PKU-Anker LLM Lab",
+        "University of Washington"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "external_key": "arxiv:2502.13189",
+      "title": "MoBA: Mixture of Block Attention for Long-Context LLMs",
+      "source": "arxiv",
+      "source_url": "https://arxiv.org/abs/2502.13189",
+      "relation_type": "contrasts-with",
+      "why_related": "MoBA is a representative block-sparse long-context attention method and is conceptually close to the block-level stage HISA uses for coarse filtering. HISA differs by preserving a token-level refinement stage and keeping the final sparse pattern token-wise rather than block-only.",
+      "venue": "arXiv preprint",
+      "year": "2025",
+      "authors": [
+        "Enzhe Lu",
+        "Zhejun Jiang",
+        "Jingyuan Liu",
+        "Yulun Du",
+        "Tao Jiang",
+        "Chao Hong",
+        "Shaowei Liu",
+        "Weiran He",
+        "Enming Yuan",
+        "Yuzhi Wang",
+        "Zhiqi Huang",
+        "Huan Yuan",
+        "Suting Xu",
+        "Xinran Xu",
+        "Guokun Lai",
+        "Yanru Chen",
+        "Huabin Zheng",
+        "Junjie Yan",
+        "Jianlin Su",
+        "Yuxin Wu",
+        "Neo Y. Zhang",
+        "Zhilin Yang",
+        "Xinyu Zhou",
+        "Mingxing Zhang",
+        "Jiezhong Qiu"
+      ],
+      "affiliations": [
+        "Moonshot AI",
+        "Tsinghua University",
+        "Zhejiang Lab/Zhejiang University"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "notes": [
+    "No related papers are currently present in the repository, so the relation test fell back to external search.",
+    "arXiv returned enough high-confidence candidates, so Google Scholar was not used in this run."
+  ]
+}

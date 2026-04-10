@@ -1,0 +1,65 @@
+[
+  {
+    "claim_type": "problem",
+    "snippet": "The paper identifies the token-wise sparse-attention indexer as an O(L^2) per-layer bottleneck because each query still scores the full prefix.",
+    "source_type": "pdf",
+    "location": "page 1",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "method",
+    "snippet": "HISA replaces the flat scan with a two-stage hierarchy: block-level coarse filtering using pooled block representations, followed by token-level refinement within retained blocks.",
+    "source_type": "pdf",
+    "location": "pages 1-4",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "compatibility",
+    "snippet": "The method preserves the same token-level top-k output structure consumed by Sparse MLA and is presented as a drop-in, training-free indexer replacement.",
+    "source_type": "pdf",
+    "location": "pages 1-2",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "complexity",
+    "snippet": "The paper states the per-query indexing complexity drops from O(L) to O(L/B + mB), and the per-layer cost from O(L^2) to O(L^2/B + LmB).",
+    "source_type": "pdf",
+    "location": "page 2",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "kernel_result",
+    "snippet": "At 64K context length, HISA reports about 2.16x kernel-level speedup under a 16K candidate budget and up to 3.75x under a fixed 8K budget on an NVIDIA A100 GPU.",
+    "source_type": "pdf",
+    "location": "page 7",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "niah_result",
+    "snippet": "On Needle-in-a-Haystack, HISA closely matches original DSA retrieval performance with only marginal degradation at extreme lengths and depths, while outperforming a block-only baseline.",
+    "source_type": "pdf",
+    "location": "page 7",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "longbench_result",
+    "snippet": "On LongBench, HISA remains close to DSA on both DeepSeek-V3.2 and GLM-5, and slightly exceeds DSA on average for GLM-5 according to Table 1.",
+    "source_type": "pdf",
+    "location": "page 8",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "limitation",
+    "snippet": "The paper explicitly notes possible information loss in coarse filtering, especially when mean-pooled block representatives cross semantic boundaries, and suggests overlapping or adaptive blocks as future work.",
+    "source_type": "pdf",
+    "location": "page 9",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "evaluation_setup",
+    "snippet": "The appendix states that the long-context evaluation is zero-shot, uses DeepSeek-V3.2 and GLM-5 served with vLLM in FP8, and adjusts chat-template and concurrency settings to fit model-specific constraints.",
+    "source_type": "pdf",
+    "location": "pages 12-13",
+    "confidence": "high"
+  }
+]

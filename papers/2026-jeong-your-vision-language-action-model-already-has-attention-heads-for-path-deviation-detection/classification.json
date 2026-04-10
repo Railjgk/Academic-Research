@@ -1,0 +1,28 @@
+{
+  "paper_id": "2026-jeong-your-vision-language-action-model-already-has-attention-heads-for-path-deviation-detection",
+  "primary_domain": "robotics",
+  "secondary_tags": [
+    "vision-language-action",
+    "embodied ai",
+    "robot navigation",
+    "anomaly detection",
+    "safe recovery"
+  ],
+  "task_tags": [
+    "path deviation detection",
+    "navigation rollback",
+    "real-world robot deployment"
+  ],
+  "method_family": [
+    "attention-head interpretability",
+    "training-free anomaly detection",
+    "reinforcement-learning recovery"
+  ],
+  "benchmarks": [
+    "VLN-CE R2R",
+    "Isaac Lab",
+    "real-world robot experiments"
+  ],
+  "reasoning": "The paper is primarily an embodied robotics and VLA systems paper. Its core contribution is using internal attention heads from a VLA navigation model for online failure detection and combining that signal with robotic recovery, which places it closer to robotics and embodied AI than generic multimodal reasoning.",
+  "confidence": "high"
+}

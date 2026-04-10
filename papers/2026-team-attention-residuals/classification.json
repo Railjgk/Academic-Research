@@ -1,0 +1,32 @@
+{
+  "paper_id": "2026-team-attention-residuals",
+  "primary_domain": "llm",
+  "secondary_tags": [
+    "transformer architecture",
+    "residual connections",
+    "training stability",
+    "depth-wise routing",
+    "llm pretraining"
+  ],
+  "task_tags": [
+    "residual redesign",
+    "scaling law evaluation",
+    "large-scale pretraining analysis",
+    "depth mixing analysis"
+  ],
+  "method_family": [
+    "attention over layer outputs",
+    "block depth aggregation",
+    "content-dependent residual mixing"
+  ],
+  "benchmarks": [
+    "scaling law sweeps",
+    "Kimi Linear 48B downstream evaluation",
+    "MMLU",
+    "GPQA-Diamond",
+    "HumanEval",
+    "C-Eval"
+  ],
+  "reasoning": "The paper is primarily an LLM architecture and training paper. Its main contribution is redesigning residual aggregation across depth by replacing fixed PreNorm accumulation with dynamic attention over prior layer outputs, then making that mechanism practical at scale through block-wise compression and systems optimizations.",
+  "confidence": "high"
+}

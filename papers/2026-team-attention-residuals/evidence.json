@@ -1,0 +1,65 @@
+[
+  {
+    "claim_type": "problem",
+    "snippet": "The paper argues that standard PreNorm residuals accumulate all previous layer outputs with fixed unit weight, which leads to hidden-state growth and progressively dilutes each layer's contribution.",
+    "source_type": "pdf",
+    "location": "page 1",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "method",
+    "snippet": "Full Attention Residuals replaces fixed residual addition with softmax attention over preceding layer outputs, so each layer can selectively aggregate earlier representations with learned depth-wise weights.",
+    "source_type": "pdf",
+    "location": "pages 1-4",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "system_design",
+    "snippet": "Block AttnRes groups layers into blocks and attends over block-level summaries plus the current partial block, reducing memory overhead while preserving most of the benefits of full depth-wise attention.",
+    "source_type": "pdf",
+    "location": "pages 1, 3-8",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "inference_efficiency",
+    "snippet": "The paper reports that the two-phase inference schedule keeps the end-to-end inference latency overhead below 2 percent on typical workloads, and reduces prefilling memory from about 15 GB to roughly 1.9 GB per device in a 128K-context example with tensor parallelism.",
+    "source_type": "pdf",
+    "location": "page 8",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "scaling_law",
+    "snippet": "Across five model sizes, both Full and Block AttnRes achieve lower fitted validation loss than the baseline. At 5.6 PFLOP/s-days, Block AttnRes reaches 1.692 versus the baseline's 1.714, which the paper interprets as about a 1.25x compute advantage.",
+    "source_type": "pdf",
+    "location": "pages 8-9",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "main_result",
+    "snippet": "On the largest Kimi Linear-based 48B total / 3B activated model trained on 1.4T tokens, AttnRes improves nearly all reported downstream scores, including GPQA-Diamond from 36.9 to 44.4, Math from 53.5 to 57.1, HumanEval from 59.1 to 62.2, and C-Eval from 79.6 to 82.5.",
+    "source_type": "pdf",
+    "location": "pages 9-10",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "analysis",
+    "snippet": "Training-dynamics analysis shows that Block AttnRes yields lower validation loss, more bounded output magnitudes across depth, and a more uniform gradient distribution than the PreNorm baseline.",
+    "source_type": "pdf",
+    "location": "page 10",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "ablation",
+    "snippet": "Ablations show that input-dependent depth mixing matters: replacing the attention-style mechanism with input-independent mixing hurts performance, and removing softmax or RMSNorm also degrades loss.",
+    "source_type": "pdf",
+    "location": "pages 11-12",
+    "confidence": "high"
+  },
+  {
+    "claim_type": "interpretation",
+    "snippet": "The paper's learned attention maps show strong locality but also persistent use of the embedding source and selective off-diagonal depth skips, supporting the claim that AttnRes learns structured long-range depth routing rather than uniform averaging.",
+    "source_type": "pdf",
+    "location": "page 13",
+    "confidence": "high"
+  }
+]

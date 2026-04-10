@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-04-10T07:59:09.150874+00:00",
+  "source_type": "pdf",
+  "source_path": "C:\\Users\\gaokn\\Downloads\\2603.28458v3.pdf",
+  "estimation_method": "chars_div_4_fallback",
+  "source_text_chars": 38840,
+  "estimated_source_tokens": 9710,
+  "llm_tokens_used": 0,
+  "recorded_total_tokens": 0
+}

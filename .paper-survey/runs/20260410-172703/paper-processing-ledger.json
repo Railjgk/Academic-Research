@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-04-10T09:38:16.581011+00:00",
+  "paper_id": "2026-team-attention-residuals",
+  "estimation_method": "tiktoken_o200k_base",
+  "estimated_input_tokens": 20491,
+  "estimated_output_tokens": 4860,
+  "estimated_total_tokens": 25351,
+  "repo_candidates_checked": 2,
+  "final_relations_recorded": 3,
+  "arxiv_queries_used": 3,
+  "scholar_queries_used": 0
+}

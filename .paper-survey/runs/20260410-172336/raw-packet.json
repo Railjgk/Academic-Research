@@ -1,0 +1,138 @@
+{
+  "title": "ATTENTIONRESIDUALS TECHNICALREPORT OFATTENTIONRESIDUALS Kimi Team /gtbhttps://github.com/MoonshotAI/Attention-Residuals",
+  "authors": [
+    "Residual connections [] with PreNorm [] are standard in modern LLMs",
+    "yet they accumulate"
+  ],
+  "abstract": "Residual connections [12] with PreNorm [60] are standard in modern LLMs, yet they accumulate all layer outputs with fixed unit weights. This uniform aggregation causes uncontrolled hidden-state growth with depth, progressively diluting each layer’s contribution [27]. We proposeAttention Residuals (AttnRes), which replaces this fixed accumulation with softmax attention over preceding layer outputs, allowing each layer to selectively aggregate earlier representations with learned, input- dependent weights. To address the memory and communication overhead of attending over all preceding layer outputs for large-scale model training, we introduceBlock AttnRes, which partitions layers into blocks and attends over block-level representations, reducing the memory footprint while preserving most of the gains of full AttnRes. Combined with cache-based pipeline communication and a two-phase computation strategy, Block AttnRes becomes a practical drop-in replacement for standard residual connections with minimal overhead. Scaling law experiments confirm that the improvement is consistent across model sizes, and ablations validate the benefit of content-dependent depth-wise selection. We further integrate AttnRes into the Kimi Linear architecture [69] (48B total / 3B activated parameters) and pre-train on 1.4T tokens, where AttnRes mitigates PreNorm dilution, yielding more uniform output magnitudes and gradient distribution across depth, and improves downstream performance across all evaluated tasks. Embedding ... Attention MoE Attention MoE Output (a) Standard Residuals Embedding ... α Attention α MoE α Attention α MoE w w w w Output αw α α α α α (b) Full Attention Residuals Embedding ··· Blockn-2 Blockn-1 Attention MoE Attention MoE Output α α α α α α α α α α w w w w w AttnRes Op(α) w Q K V (c) Block Attention Residuals Figure 1: Overview of Attention Residuals.(a)Standard Residuals: standard residual connections with uniform additive accumulation. (b)Full AttnRes: each layer selectively aggregates all previous layer outputs via learned attention weights.(c)Block AttnRes: layers are grouped into blocks, reducing memory fromO(Ld)toO(N d). arXiv:2603.15031v1 [cs.CL] 16 Mar 2026 Attention ResidualsTECHNICALREPORT",
+  "affiliations": [],
+  "year": "unknown",
+  "venue": "unknown",
+  "submission_status": "unknown",
+  "source_url": "https://arxiv.org/abs/2603.15031",
+  "source_type": "pdf",
+  "page_count": 21,
+  "section_markers": [
+    [
+      "1",
+      "Introduction"
+    ],
+    [
+      "2",
+      "Attention ResidualsTECHNICALREPORT"
+    ],
+    [
+      "2",
+      "Motivation"
+    ],
+    [
+      "2.1",
+      "Training Deep Networks via Residuals"
+    ],
+    [
+      "3",
+      "Attention Residuals: A Unified View of Time and Depth"
+    ],
+    [
+      "3",
+      "Attention ResidualsTECHNICALREPORT"
+    ],
+    [
+      "3.1",
+      "Full Attention Residuals"
+    ],
+    [
+      "3.2",
+      "Block Attention Residuals"
+    ],
+    [
+      "4",
+      "Attention ResidualsTECHNICALREPORT"
+    ],
+    [
+      "3",
+      "Inter-block attention: attend over block reps + partial sum."
+    ],
+    [
+      "5",
+      "N tensors of shape [B, T, D]: completed block representations for each previous b"
+    ],
+    [
+      "9",
+      "V = torch.stack(blocks + [partial_block]) # [N+1, B, T, D]"
+    ],
+    [
+      "10",
+      "K = norm(V)"
+    ],
+    [
+      "4",
+      "Infrastructure Design"
+    ],
+    [
+      "5",
+      "Attention ResidualsTECHNICALREPORT"
+    ],
+    [
+      "4.1",
+      "Training"
+    ],
+    [
+      "2",
+      "Npd.(7)"
+    ],
+    [
+      "2",
+      "Npd"
+    ],
+    [
+      "6",
+      "Attention ResidualsTECHNICALREPORT"
+    ],
+    [
+      "4.2",
+      "Inference"
+    ],
+    [
+      "7",
+      "Attention ResidualsTECHNICALREPORT"
+    ],
+    [
+      "15",
+      "GB of memory for a 128K-token sequence with 8 blocks. We mitigate this by shardin"
+    ],
+    [
+      "5",
+      "Experiments"
+    ],
+    [
+      "5.1",
+      "Scaling Laws"
+    ],
+    [
+      "8",
+      "Attention ResidualsTECHNICALREPORT"
+    ],
+    [
+      "5.2",
+      "Main Results"
+    ],
+    [
+      "9",
+      "Attention ResidualsTECHNICALREPORT"
+    ],
+    [
+      "1.5",
+      "Step"
+    ],
+    [
+      "15",
+      "Transformer Block Index"
+    ],
+    [
+      "3",
+      "Transformer Block Index"
+    ]
+  ],
+  "raw_text_path": "C:\\Users\\gaokn\\Downloads\\2603.15031v1.pdf"
+}

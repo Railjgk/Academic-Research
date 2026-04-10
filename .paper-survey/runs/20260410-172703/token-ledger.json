@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-04-10T09:27:19.406289+00:00",
+  "source_type": "pdf",
+  "source_path": "C:\\Users\\gaokn\\Downloads\\2603.15031v1.pdf",
+  "estimation_method": "tiktoken_o200k_base",
+  "source_text_chars": 72925,
+  "estimated_source_tokens": 20394,
+  "llm_tokens_used": 0,
+  "recorded_total_tokens": 0
+}

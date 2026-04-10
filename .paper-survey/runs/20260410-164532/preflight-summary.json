@@ -1,0 +1,13 @@
+{
+  "repo": "C:\\Users\\gaokn\\Desktop\\Workspace\\Academic-Research",
+  "pdf": "C:\\Users\\gaokn\\Downloads\\2603.13782v1.pdf",
+  "expected_remote": "git@github.com:Railjgk/Academic-Research.git",
+  "actual_remote": "git@github.com:Railjgk/Academic-Research.git",
+  "remote_ok": true,
+  "budget_allows_current_usage": true,
+  "budget_blocks_over_limit": true,
+  "token_ledger_recorded": true,
+  "usage_file": "C:\\Users\\gaokn\\Desktop\\Workspace\\Academic-Research\\.paper-survey\\runs\\20260410-164532\\usage.json",
+  "aggregate_usage_file": "C:\\Users\\gaokn\\Desktop\\Workspace\\Academic-Research\\.paper-survey\\usage.json",
+  "run_dir": "C:\\Users\\gaokn\\Desktop\\Workspace\\Academic-Research\\.paper-survey\\runs\\20260410-164532"
+}

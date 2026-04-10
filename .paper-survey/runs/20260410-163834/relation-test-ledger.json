@@ -1,0 +1,14 @@
+{
+  "task": "relation-test",
+  "paper_id": "2026-xu-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention",
+  "timestamp_local": "2026-04-10T16:39:08.263522",
+  "tokenizer": "o200k_base",
+  "repo_candidates_found": 0,
+  "external_candidates_considered": 3,
+  "arxiv_queries": 3,
+  "scholar_queries": 0,
+  "estimated_input_tokens": 5988,
+  "estimated_output_tokens": 55,
+  "estimated_total_tokens": 6043,
+  "note": "Estimated token usage for relation testing. Current workflow does not have API-side token metering, so these values are tokenizer-based estimates."
+}
